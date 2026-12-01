@@ -16,8 +16,22 @@
         margin-bottom: 0;
         line-height: 0.5; 
     }
+    h4 { color: rgb(40, 104, 31); 
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    line-height: 0.5; 
+    }
     p { font-size: 1.2em;
 
+    }
+    ol {
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-rows: repeat(5, auto);
+        gap: 6px 15px;
+        text-align: left;
+        list-style-position: inside;
+        padding: 0;
     }
     </style>
     <head> 
@@ -34,6 +48,22 @@
     <h3>About Dogs</h3>
     <p>A domesticated mammal in the family Canidae, descended from wolves and bred by humans over tens of thousands of years</p>
 </div>
+     <div style="background-color: rgb(255, 255, 255); text-align: center; padding: 20px; border-radius: 10px; max-width: 400px; margin: 20px auto;" >
+            <h4>Most Popular Dog Breeds</h4>
+        <ol>
+            <li>French Bulldog</li>
+            <li>Labrador Retriever</li>
+            <li>Golden Retriever</li>
+            <li>German Shepherd Dog</li>
+            <li>Dachshund</li>
+            <li>Poodle</li>
+            <li>Beagle</li>
+            <li>Rottweiler</li>
+            <li>German Shorthaired Pointer</li>
+            <li>Bulldog</li>
+        </ol>
+    </div>
     </body> 
+
    
 </html>
